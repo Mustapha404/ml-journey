@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données et modèles (trop lourds pour GitHub)
+data/
+*.csv
+*.zip
+*.pt
+*.pth
+*.ckpt
+
+# Outils
+wandb/
+.DS_Store
+.vscode/
+kaggle.json
